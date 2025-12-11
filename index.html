@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Greenden</title>
+    <!------------Tailwindlink----------->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+    <!------------responcivenavbar------------>
+    <nav class="bg-green-100 p-3 flex items-center justify-between shadow-xl sticky top-0 z-10">
+        <h1 class="text-3xl font-bold">Greenden</h1>
+
+        <svg id="menuicon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="w-6 md:hidden">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+
+        <ul class="flex gap-5 text-gray-600 hidden md:flex">
+
+            <li>
+                <a class="hover:underline hover:text-black" href="#">Home</a>
+            </li>
+
+
+            <li>
+                <a class="hover:underline hover:text-black" href="product.html">Productes</a>
+            </li>
+
+            <li>
+                <a class="hover:underline hover:text-black" href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!---------------------side nav------------------------------->
+
+    <section id="sidenav" class="bg-green-100 fixed z-20 top-0 right-0 transition-all duration-1000"
+        style="width: 50%; height:100vh; right:-50%;">
+
+        <div class="text-right p-5 ">
+            <p id="close-nav" class="inline cursor-pointer">X</p>
+        </div>
+
+        <ul class="flex flex-col gap-10 items-center text-gray-600  md:flex">
+
+
+            <li>
+                <a class="hover:underline hover:text-black" href="#">Home</a>
+            </li>
+
+
+            <li>
+                <a class="hover:underline hover:text-black" href="product.html">Productes</a>
+            </li>
+
+            <li>
+                <a class="hover:underline hover:text-black" href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!---------------header-section--------->
+    <section class="bg-green-100 p-4 flex justify-center">
+        <div>
+            <p class="mb-4">We offer you a wide range of artificial and natural flowers</p>
+            <h1 class="mb-5 fond-bold text-3xl">Plants for your inetrerier</h1>
+            <div>
+                <button class="bg-black text-white rounded p-2">Shop Now</button>
+                <button class="border border-black rounded p-2">Watch video</button>
+            </div>
+            <p class="mt-5">160+ plant species | 100+ Clientes</p>
+        </div>
+
+        <div class="hidden  md:block px-10 ">
+            <img src="images/headingimg1.jpg" alt="no image " class="h-50 w-60 rounded ">
+        </div>
+
+    </section>
+
+    <section class="text-center mt-5">
+        <h2 class="text-3xl font-bold">About Us</h2>
+        <p>The site for those who admire the beauty and hormony of nature</p>
+
+        <div class="md:flex">
+            <div class="border border-black p-2 m-5 ">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class=" w-10 inline">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25ZM6.75 12h.008v.008H6.75V12Zm0 3h.008v.008H6.75V15Zm0 3h.008v.008H6.75V18Z" />
+                </svg>
+
+                <h2 class="font-medium ">Large assortment</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere qui, quo aliquam atque eum tempora
+                    et eveniet esse! Facere inventorquos, maxime error accusantium. Mollitia, corporis.</p>
+            </div>
+
+            <div class="border border-black p-2 m-5">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="w-10 inline">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" />
+                </svg>
+                <h2 class="font-medium">Free and fast shipping</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere qui, quo aliquam atque eum tempora
+                    et eveniet esse! Facere inventorquos, maxime error accusantium. Mollitia, corporis.</p>
+            </div>
+
+            <div class="border border-black p-2 m-5">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class=" w-10 inline">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3" />
+                </svg>
+                <h2 class="font-medium">24/7 Support</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere qui, quo aliquam atque eum tempora
+                    et eveniet esse! Facere inventorquos, maxime error accusantium. Mollitia, corporis.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-------------bestseller---------------->
+
+    <section class="p-4 text-center">
+
+        <h1 class="font-bold text-3xl mt-5">Best seller</h1>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 mt-5 gap-5 ">
+            <div class="mt-4">
+                <img src="images/greenimg1.jpg" alt="no image"
+                    class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1>Baberton</h1>
+                <p>$45</p>
+
+
+            </div>
+
+            <div class="mt-4">
+                <img src="images/greenimg2.jpg" alt="no image"
+                    class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1>Arum lilly</h1>
+                <p>$24</p>
+
+            </div>
+
+
+            <div class="mt-4">
+                <img src="images/greenimg3.jpg" alt="no image"
+                    class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1>Carnation</h1>
+                <p>$21</p>
+
+            </div>
+
+            <div class="mt-4">
+                <img src="images/greenimg4.jpg" alt="no image"
+                    class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1>Columpine</h1>
+                <p>$71</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="m-5 ">
+        <h1 class="font-bold text-3xl text-center">Customer Reviewes</h1>
+
+
+
+        <div class="bg-green-200 text-black mt-4 p-4 rounded hover:shadow-xl">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad, quos totam vel quod odio exercitationem
+                inventore id cupiditate delectus enim voluptate expedita velit, aspernatur ea alias dolorum auam dus
+                maiores.</p>
+            <h2 class="font-bold text-orange-800">Jim amir</h2>
+        </div>
+
+        <div class="bg-green-200 text-black mt-4 p-4 rounded hover:shadow-xl">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad, quos totam vel quod odio exercitationem
+                inventore id cupiditate delectus enim voluptate expedita velit, aspernatur ea alias dolormquam dolores
+                conses.</p>
+            <h2 class="font-bold text-orange-800">Mathiev</h2>
+
+        </div>
+
+        <div class="bg-green-200 text-black mt-4 p-4 rounded hover:shadow-xl">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad, quos totam vel quod odio exercitationem
+                inventore id cupiditate delectus enim voluptate expedita velit, asp, dignissimos excepturi!
+                Iustdoloribus maiores.</p>
+            <h2 class="font-bold text-orange-800">Amir</h2>
+
+        </div>
+
+
+    </section>
+
+    <section class="text-center">
+        <h1 class="font-bold text-3xl mt-5 ">Join our News Letter</h1>
+        <p>Signup for our email newspaper to get exclusive discountes,uptates, and more</p>
+        <input type="text" class="border border-black p-2 m-2 mt-4 w-95 md:w-240">
+        <div>
+            <button class="bg-black text-white p-3 m-1 underline">Subscripe</button>
+        </div>
+    </section>
+
+    <!-------------footer---------------------->
+    <section class="bg-green-100  p-10 flex flex-col gap-5">
+        <h1 class="font-bold text-3xl underline">Greenden</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expeditquaerat?</p>
+        <p>@ 2025 Greenden.com</p>
+    </section>
+
+    <script src="index.js">
+
+    </script>
+
+
+</body>
+
+</html>

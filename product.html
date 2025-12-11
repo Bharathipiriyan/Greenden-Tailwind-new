@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Greenden</title>
+    <!------------Tailwindlink----------->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+    <!------------responcivenavbar------------>
+    <nav class="bg-green-100 p-3 flex items-center justify-between shadow-xl sticky top-0 z-10">
+        <h1 class="text-3xl font-bold">Greenden</h1>
+
+        <svg id="menuicon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="w-6 md:hidden">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+
+
+
+        <ul class="flex gap-5 text-gray-600 hidden md:flex">
+
+            <li>
+                <a class="hover:underline hover:text-black" href="index.html">Home</a>
+            </li>
+
+
+            <li>
+                <a class="hover:underline hover:text-black" href="#">Productes</a>
+            </li>
+
+            <li>
+                <a class="hover:underline hover:text-black" href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <!-------------------------sidenav------------------------------->
+
+    <section id="sidenav" class="bg-green-100 fixed z-20 top-0 right-0 transition-all duration-1000"
+        style="width: 50%; height:100vh; right:-50%;">
+
+        <div class="text-right p-5 ">
+            <p id="close-nav" class="inline cursor-pointer">X</p>
+        </div>
+
+        <ul class="flex flex-col gap-10 items-center text-gray-600  md:flex">
+
+
+            <li>
+                <a class="hover:underline hover:text-black" href="#">Home</a>
+            </li>
+
+
+            <li>
+                <a class="hover:underline hover:text-black" href="product.html">Productes</a>
+            </li>
+
+            <li>
+                <a class="hover:underline hover:text-black" href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!----------------------searchbar-------------------------------->
+    
+
+    <!----------------------------images----------------------------------->
+
+    <section class="text-center mt-8">
+        
+             <h1 class="font-bold text-3xl">Our productes</h1>
+             <input id="searchbar" type="text" placeholder="Search productes.." class="border border-black p-2 mt-3 w-80 md:w-240 ">
+        
+        <div id="product-container" class="grid grid-cols-2 gap-5 m-5 mt-8 text-center md:grid-cols-4 ">
+            <div>
+                <img src="images/productimg1.jpg" alt="no image"
+                    class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1 class="font-bold">Carnation</h1>
+                <p>$21</p>
+            </div>
+
+            <div>
+                <img src="images/productimg2.jpg" alt="no image"
+                    class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1 class="font-bold">Sunflower</h1>
+                <p>$35</p>
+
+            </div>
+
+            <div>
+                <img src="images/productimg3.jpg" alt="no image"
+                    class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1 class="font-bold">Daffodil</h1>
+                <p>$44</p>
+
+            </div>
+
+            <div>
+                <img src="images/productimg4.jpg" alt="no image"
+                    class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1 class="font-bold">Orchid</h1>
+                <p>$55</p>
+
+            </div>
+
+            <div>
+                <img src="images/productimg5.jpg" alt="no image"
+                    class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1 class="font-bold">Dahilla</h1>
+                <p>$66</p>
+
+            </div>
+
+            <div>
+                <img src="images/productimg6.jpg" alt="no image"
+                    class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1 class="font-bold">Carnation</h1>
+                <p>$74</p>
+
+            </div>
+
+            <div>
+                <img src="images/productimg7.jpg" alt="no image"
+                    class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1 class="font-bold">Iris</h1>
+                <p>$92</p>
+
+            </div>
+
+            <div>
+                <img src="images/productimg8.jpg" alt="no image"
+                    class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1 class="font-bold">Peony</h1>
+                <p>$101</p>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-------------footer---------------------->
+    <section class="bg-green-100  p-10 flex flex-col gap-5">
+        <h1 class="font-bold text-3xl underline">Greenden</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expeditquaerat?</p>
+        <p>@ 2025 Greenden.com</p>
+    </section>
+
+    <script src="product.js">
+
+    </script>
+
+
+</body>
+
+</html>
